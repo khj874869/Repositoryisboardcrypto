@@ -22,7 +22,7 @@ class ScannerRuntime:
             'last_error': None,
             'last_scan_at': None,
             'refresh_seconds': self.refresh_seconds,
-            'symbols': [row['symbol'] for row in db.list_scanner_instruments()],
+            'symbols': [],
             'interval': db.DISCOVERABLE_SCANNER_INTERVAL,
             'requested_provider': self.requested_provider,
             'active_provider': self._provider.name,
